@@ -11,9 +11,45 @@
 
 import pandas as pd
 
-tele_file = open("telemetry_data(in).csv", mode = 'r')
 
-content = tele_file.read()
-print(content)
+df = pd.read_csv("telemetry_data.csv")
+#print(df.head())
 
-tele_file.close()
+
+
+
+#calcualting metrics and aggregating data to find the turbine ids that are failing
+metrics = df.groupby("turbine_id").agg({"rpm":'mean',
+                                        "vibration_mm_s":'mean',
+                                        "temperature_c":'mean'})
+print(metrics.head())
+
+#parse through using pandas methods
+#each row is a dictionary and iterrows() pasrses through the turbine id index with its row 
+failing_turb = []
+for index, row in metrics.iterrows():
+    if row["temperature_c"] > 85 or row["vibration_mm_s"] > 15:
+        failing_turb.append(index)
+
+print(failing_turb)
+
+
+
+
+
+
+
+
+
+
+
+#tele_file = open("telemetry_data.csv", mode = 'r')
+
+#line = tele_file.readline().strip()
+
+#while line != "":
+    #lst_line = line.strip().split(",")
+    #print(lst_line)
+    #line = tele_file.readline()
+
+
