@@ -1,0 +1,46 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="Mea_tXm_zdrxO8dkCgFg">
+    <mxGraphModel dx="1702" dy="1009" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="py617ESQBhJDmdXliauE-10" edge="1" parent="1" source="py617ESQBhJDmdXliauE-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="py617ESQBhJDmdXliauE-3" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="py617ESQBhJDmdXliauE-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="turbine sensors (temp, vibration, speed)" vertex="1">
+          <mxGeometry height="100" width="190" x="280" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="py617ESQBhJDmdXliauE-5" edge="1" parent="1" source="py617ESQBhJDmdXliauE-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="py617ESQBhJDmdXliauE-4" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="py617ESQBhJDmdXliauE-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="message queue (Apache kafka, AWS kinesis) - buffers data safely" vertex="1">
+          <mxGeometry height="90" width="190" x="280" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="py617ESQBhJDmdXliauE-7" edge="1" parent="1" source="py617ESQBhJDmdXliauE-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="py617ESQBhJDmdXliauE-6" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="py617ESQBhJDmdXliauE-9" edge="1" parent="1" source="py617ESQBhJDmdXliauE-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="py617ESQBhJDmdXliauE-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="py617ESQBhJDmdXliauE-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Stream processing(AWS lambda) - processes data instantly as it arrives and detects anomalies, alerts" vertex="1">
+          <mxGeometry height="90" width="190" x="280" y="400" as="geometry" />
+        </mxCell>
+        <mxCell id="py617ESQBhJDmdXliauE-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Hot data storage - stores into live dashboard , recent data" vertex="1">
+          <mxGeometry height="85" width="195" x="160" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="py617ESQBhJDmdXliauE-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Cold data storage - old data stored in a data lake, history/archive" vertex="1">
+          <mxGeometry height="90" width="190" x="430" y="640" as="geometry" />
+        </mxCell>
+        <mxCell id="py617ESQBhJDmdXliauE-11" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="data storag/file storage - needs processed data" vertex="1">
+          <mxGeometry height="30" width="120" x="100" y="570" as="geometry" />
+        </mxCell>
+        <mxCell id="py617ESQBhJDmdXliauE-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="message queue: apache kafka" vertex="1">
+          <mxGeometry height="75" width="110" x="110" y="130" as="geometry" />
+        </mxCell>
+        <mxCell id="py617ESQBhJDmdXliauE-14" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="lamdba&amp;nbsp; processing : code that runs, needs data coming in&amp;nbsp;" vertex="1">
+          <mxGeometry height="70" width="150" x="90" y="300" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
